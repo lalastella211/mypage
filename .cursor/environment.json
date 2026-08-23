@@ -1,0 +1,16 @@
+{
+  "name": "mypage",
+  "terminals": [
+    {
+      "name": "static-server",
+      "command": "python3 -m http.server 8080",
+      "description": "Serves the static site (index.html) at http://localhost:8080. All CSS/JS dependencies (Bootstrap, jQuery, Google Fonts) load from CDNs, so no install step is required."
+    }
+  ],
+  "ports": [
+    {
+      "name": "web",
+      "port": 8080
+    }
+  ]
+}
